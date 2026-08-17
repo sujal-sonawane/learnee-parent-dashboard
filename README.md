@@ -358,11 +358,11 @@ You may also register a new parent account anytime using the **Sign Up** page.
 ## GitHub Repository
 
 GitHub Repository:
-`[ADD AFTER PUSHING]`
+`https://github.com/sujal-sonawane/learnee-parent-dashboard`
 
 ---
 
 ## Live Demo
 
 Live Demo:
-`[ADD AFTER DEPLOYMENT]`
+`https://learnee-parent-dashboard.vercel.app`
