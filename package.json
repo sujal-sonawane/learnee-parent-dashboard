@@ -1,0 +1,14 @@
+{
+  "name": "learniee-parent-dashboard-monorepo",
+  "version": "1.0.0",
+  "description": "Full Stack Ed-Tech Parent Course Dashboard for Learniee",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "install:all": "npm --prefix server install && npm --prefix client install"
+  },
+  "keywords": ["ed-tech", "react", "express", "dashboard", "full-stack"],
+  "author": "Sujal",
+  "license": "ISC"
+}

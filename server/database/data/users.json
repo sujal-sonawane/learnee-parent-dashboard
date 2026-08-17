@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Sujal Sharma",
+    "email": "parent@learniee.com",
+    "password": "$2b$10$9P8Q4JIg3SyfEBxFIC9l0ez1LnWwZtNARUt7KitiVhAuxkqVz/6RS",
+    "role": "parent",
+    "created_at": "2026-08-17T14:38:36.081Z"
+  },
+  {
+    "id": 2,
+    "name": "Anita Verma",
+    "email": "testparent_1786977906468@example.com",
+    "password": "$2b$10$.tne3QWo5hkLpSn5zsvLLes9jIMIqGdQDtdp6PgFgjrZV1FqkQuOG",
+    "role": "parent",
+    "created_at": "2026-08-17T14:45:06.550Z"
+  },
+  {
+    "id": 3,
+    "name": "Anita Verma",
+    "email": "testparent_1786977937809@example.com",
+    "password": "$2b$10$b1iGHoebJ5ajNPhUkE/lTO/VRykQHI2frVcVszWOya08okDJ8cr1m",
+    "role": "parent",
+    "created_at": "2026-08-17T14:45:37.891Z"
+  },
+  {
+    "id": 4,
+    "name": "Anita Verma",
+    "email": "testparent_1786977986116@example.com",
+    "password": "$2b$10$8oHNzLVT58/y5CpzIFi1kucicAJnOvPpTXzV4Gf8V08TQnINSul8q",
+    "role": "parent",
+    "created_at": "2026-08-17T14:46:26.198Z"
+  },
+  {
+    "id": 5,
+    "name": "Anita Verma",
+    "email": "testparent_1786978450460@example.com",
+    "password": "$2b$10$8m59o7POUj/KyI8TIx2dxOpf8FDu1YivorQs2rHbJjxviYubYxNEq",
+    "role": "parent",
+    "created_at": "2026-08-17T14:54:10.517Z"
+  },
+  {
+    "id": 6,
+    "name": "Anita Verma",
+    "email": "testparent_1786978863160@example.com",
+    "password": "$2b$10$rTb6QDiGZ2RBgxtqyO2E5uUKAaBQvz7GAPS/zWHUyYcJgicbsPh/.",
+    "role": "parent",
+    "created_at": "2026-08-17T15:01:03.235Z"
+  },
+  {
+    "id": 7,
+    "name": "Sujal",
+    "email": "sujal.sonawane22@gmail.com",
+    "password": "$2b$10$U8sBi8hCEZm0GtjZQAMDmOa/ZTAu7NrrXvZac89C5zb0imyea4MuC",
+    "role": "parent",
+    "created_at": "2026-08-17T15:11:23.252Z"
+  },
+  {
+    "id": 8,
+    "name": "Anita Verma",
+    "email": "testparent_1786982286214@example.com",
+    "password": "$2b$10$w6y0ZAxhbfughtFsew/O2.n97WwBgzt.4zd718xrWFl5K9D3QPsvS",
+    "role": "parent",
+    "created_at": "2026-08-17T15:58:06.273Z"
+  }
+]
